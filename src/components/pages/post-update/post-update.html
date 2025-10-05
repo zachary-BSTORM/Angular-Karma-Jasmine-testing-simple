@@ -1,0 +1,14 @@
+<h1>Update Post</h1>
+
+<form [formGroup]="monForm" (ngSubmit)="updatePost()">
+  <div>
+    <label for="title">Title:</label>
+    <input id="title" formControlName="title" />
+  </div>
+  <div>
+    <label for="content">Content:</label>
+    <textarea id="content" formControlName="content"></textarea>
+  </div>
+  <button type="submit" [disabled]="monForm.invalid">Update Post</button>
+</form>
+<button (click)="deletePost()">Delete Post</button>

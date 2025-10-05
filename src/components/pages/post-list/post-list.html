@@ -1,0 +1,12 @@
+<h1>Post List</h1>
+
+<ul>
+    @for(p of posts;track p){
+        <li>
+            <h2>{{p.title}}</h2>
+            <h4>Author: {{p.author}}</h4>
+            <p>{{p.content}}</p>
+            <button (click)="editPost(p.id)">Edit</button>
+        </li>
+    }
+</ul>

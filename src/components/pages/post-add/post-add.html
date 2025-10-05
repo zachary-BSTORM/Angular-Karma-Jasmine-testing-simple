@@ -1,0 +1,13 @@
+<h1>Add New Post</h1>
+<form [formGroup]="newPost" (ngSubmit)="addPost()">
+  <label for="title">Title:</label>
+  <input id="title" formControlName="title" required>
+
+  <label for="content">Content:</label>
+  <textarea id="content" formControlName="content" required></textarea>
+
+  <label for="author">Author:</label>
+  <input id="author" formControlName="author" required>
+
+  <button type="submit">Add Post</button>
+</form>

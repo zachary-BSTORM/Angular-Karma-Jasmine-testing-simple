@@ -1,0 +1,9 @@
+@if(post){
+
+    <h1> {{post.title}}</h1>
+    <h4>Author: {{post.author}}</h4>
+    <p>{{post.content}}</p>
+    <button (click)="updatePost()">Update</button>
+    <button (click)="deletePost()">Delete</button>
+
+}
